@@ -1,0 +1,84 @@
+/* Northstar affiliate program page */
+.affiliate-page{color:#f9f7fc}
+.affiliate-page-hero{position:relative;min-height:570px;padding:84px max(40px,calc((100vw - 1160px)/2));overflow:hidden;isolation:isolate;background:linear-gradient(100deg,rgba(13,12,16,.91) 0%,rgba(15,14,19,.78) 44%,rgba(17,15,20,.38) 100%),url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=2000&q=85') center 46%/cover no-repeat}
+.affiliate-page-hero:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 75% 55%,rgba(145,119,255,.19),transparent 38%)}
+.affiliate-page-hero-inner{position:relative;z-index:2;max-width:660px}
+.affiliate-page-hero h1{font:500 clamp(43px,5.4vw,70px)/1.04 'Manrope',sans-serif;letter-spacing:-3.8px;margin:22px 0 16px;color:#fff}
+.affiliate-page-hero h1 em,.affiliate-intro-layout h2 em,.affiliate-benefits-copy h2 em,.affiliate-brands-heading h2 em,.affiliate-faq-layout h2 em,.affiliate-final-cta h2 em{font-family:Georgia,serif;font-weight:400;color:#b9a8ff}
+.affiliate-page-hero-inner>p{max-width:560px;color:#e4e0e9;font-size:13px;line-height:1.85;margin:0}
+.affiliate-hero-actions{display:flex;align-items:center;gap:21px;margin-top:27px}
+.affiliate-hero-note{display:flex;align-items:center;gap:8px;margin-top:38px;color:#d4cedd;font-size:9px;letter-spacing:.3px}
+.affiliate-hero-note svg{color:#bdadff}
+.affiliate-hero-art{position:absolute;z-index:1;right:max(6%,calc((100vw - 1240px)/2));top:70px;width:420px;height:420px}
+.affiliate-art-glow{position:absolute;inset:50px;border-radius:50%;background:#9376ff;opacity:.18;filter:blur(75px)}
+.affiliate-art-card{position:absolute;left:77px;top:56px;width:245px;height:300px;padding:22px 21px;background:linear-gradient(145deg,rgba(43,39,53,.86),rgba(17,16,21,.93));border:1px solid rgba(255,255,255,.34);box-shadow:0 28px 75px #05040880;backdrop-filter:blur(14px);transform:rotate(5deg)}
+.affiliate-art-kicker,.affiliate-art-foot{font-size:7px;letter-spacing:1.25px;color:#c7c0d0}
+.affiliate-art-icon{margin-top:42px;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(169,147,255,.18);border:1px solid #bbaaff66;color:#c3b4ff}
+.affiliate-art-card strong{display:block;margin-top:22px;font:600 27px/1.05 'Manrope';letter-spacing:-1.1px;color:#fff}
+.affiliate-art-line{margin:23px 0 11px;height:1px;background:#ffffff35}
+.affiliate-art-chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:11px 14px;background:rgba(26,24,31,.94);border:1px solid rgba(255,255,255,.23);box-shadow:0 15px 35px #0005;color:#b9a8ff}
+.affiliate-art-chip span{font-size:7px;line-height:1.6;color:#cfcad6}.affiliate-art-chip b{font-size:8px;color:#fff;font-weight:600}
+.chip-link{left:5px;top:126px}.chip-click{right:-16px;bottom:72px}
+.affiliate-art-orbit{position:absolute;border:1px solid #d6cbff55;border-radius:50%;transform:rotate(-25deg)}
+.orbit-a{inset:25px -2px 65px 16px}.orbit-b{inset:75px 5px 25px -25px;transform:rotate(27deg)}
+.affiliate-introduction{padding:82px 40px;background:rgba(17,16,21,.68);border-bottom:1px solid #ffffff12}
+.affiliate-intro-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:start}
+.affiliate-intro-layout h2,.affiliate-benefits-copy h2,.affiliate-brands-heading h2,.affiliate-faq-layout h2{font:500 clamp(36px,4vw,49px)/1.13 'Manrope';letter-spacing:-2.2px;margin:17px 0 0;color:#fff}
+.affiliate-intro-copy p{margin:0 0 14px;color:#e0dce5;font-size:12px;line-height:1.9}
+.affiliate-intro-copy .fine-print{margin-top:22px;color:#bdb7c7;font-size:9px}
+.affiliate-how-section{padding:88px 40px;background:rgba(13,12,16,.54)}
+.affiliate-how-section .section-heading h2{color:#fff}
+.affiliate-how-section .section-heading>p{color:#d5d1dc}
+.affiliate-step-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:38px}
+.affiliate-step-card{position:relative;min-height:194px;padding:20px 18px;background:linear-gradient(145deg,rgba(29,27,34,.86),rgba(16,15,19,.84));border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 32px #0002}
+.affiliate-step-number{color:#b6a4ff;font:500 18px 'Manrope';letter-spacing:-.7px}
+.affiliate-step-line{display:block;width:34px;height:1px;background:#b8a8ff;margin:17px 0 15px}
+.affiliate-step-card h3{margin:0 0 8px;font:600 15px 'Manrope';color:#fff}
+.affiliate-step-card p{margin:0;color:#c9c4d0;font-size:9px;line-height:1.75}
+.affiliate-benefits-section{padding:82px 40px;background:rgba(22,20,27,.76)}
+.affiliate-benefits-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.affiliate-benefits-copy>p{color:#d3ced9;font-size:11px;line-height:1.85;max-width:350px;margin:15px 0 23px}
+.affiliate-benefits-list{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.affiliate-benefit-row{display:flex;align-items:center;gap:10px;min-height:51px;padding:10px 12px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.15)}
+.affiliate-benefit-row span{color:#aa96ff;font-size:8px;letter-spacing:.7px}
+.affiliate-benefit-row b{flex:1;color:#f5f2f8;font-size:9px;font-weight:500;line-height:1.4}
+.affiliate-benefit-row svg{color:#a990ff}
+.affiliate-brands-section{padding:82px 40px;background:rgba(12,11,15,.53)}
+.affiliate-brands-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:35px;margin-bottom:32px}
+.affiliate-brands-heading h2{margin-top:15px}
+.affiliate-brands-heading>p{max-width:360px;margin:0 0 3px;color:#d0cbd6;font-size:10px;line-height:1.8}
+.affiliate-brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-top:27px}
+.affiliate-brand-card{position:relative;min-width:0;min-height:112px;padding:17px 18px 13px;background:linear-gradient(145deg,rgba(30,28,35,.9),rgba(17,16,20,.84));border:1px solid rgba(255,255,255,.2);box-shadow:0 10px 28px rgba(0,0,0,.16);transition:transform .22s ease,border-color .22s ease,background .22s ease}
+.affiliate-brand-card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.42);background:linear-gradient(145deg,rgba(39,36,47,.94),rgba(20,19,24,.9))}
+.affiliate-brand-index{position:absolute;top:11px;right:13px;color:rgba(255,255,255,.42);font-size:7px;letter-spacing:1px}
+.affiliate-brand-lockup{display:flex;align-items:center;gap:10px;min-height:42px;padding-right:25px}
+.affiliate-brand-logo-wrap{position:relative;display:grid;place-items:center;flex:none;width:38px;height:38px;color:var(--affiliate-brand)}
+.affiliate-brand-logo-img{display:block;width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--affiliate-brand),transparent 72%))}
+.affiliate-brand-mark-fallback{display:grid;place-items:center;color:var(--affiliate-brand);font:800 25px/.95 'Manrope',sans-serif;letter-spacing:-1.4px}
+.affiliate-brand-logo-fallback-svg{display:block;width:34px;height:34px;overflow:visible}
+.affiliate-brand-logo-fallback-svg.amazon-logo{width:37px;height:29px;align-self:center}
+.affiliate-brand-logo-fallback-svg.adobe-logo{width:31px;height:31px}
+.affiliate-brand-lockup>b{min-width:0;color:#fff;font:700 16px/1.1 'Manrope',sans-serif;letter-spacing:-.45px;overflow-wrap:anywhere}
+.affiliate-brand-category{display:inline-block;margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.14);width:100%;color:rgba(245,242,249,.63);font-size:8px;letter-spacing:.25px}
+.affiliate-brands-section>.section-shell>.text-link{color:#d1c5ff;margin-top:24px}
+.affiliate-faq-section{padding:82px 40px;background:rgba(20,18,24,.75)}
+.affiliate-faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:75px}
+.affiliate-faq-layout>div:first-child>p{color:#d1cbd8;font-size:10px;line-height:1.7;margin:15px 0}
+.affiliate-faq-layout>div:first-child>.text-link{color:#d1c5ff}
+.affiliate-faq-item{border-bottom:1px solid #ffffff2b}
+.affiliate-faq-item:first-child{border-top:1px solid #ffffff2b}
+.affiliate-faq-item>button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:17px 0;border:0;background:transparent;color:#fff;text-align:left;font:600 12px 'Manrope'}
+.affiliate-faq-item>button svg{color:#b9a8ff;transition:transform .2s}
+.affiliate-faq-item.is-open>button svg{transform:rotate(180deg)}
+.affiliate-faq-item>p{margin:0 0 18px;max-width:680px;color:#d0cad7;font-size:10px;line-height:1.8}
+.affiliate-final-cta{padding:76px 40px 86px;background:rgba(13,12,16,.62);text-align:center}
+.affiliate-final-cta>.section-shell{max-width:750px}
+.affiliate-final-cta .eyebrow{justify-content:center}
+.affiliate-final-cta h2{font:500 clamp(39px,5vw,58px)/1.08 'Manrope';letter-spacing:-2.8px;margin:18px 0 13px;color:#fff}
+.affiliate-final-cta p{max-width:600px;margin:0 auto 23px;color:#dad5e0;font-size:12px;line-height:1.8}
+.affiliate-final-cta>.section-shell>span{display:block;margin-top:15px;color:#bdb7c6;font-size:8px}
+.arrow-down-rotate{transform:rotate(0)}
+@media(max-width:900px){.affiliate-page-hero-art{right:1%;opacity:.64;transform:scale(.88);transform-origin:center right}.affiliate-step-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.affiliate-intro-layout,.affiliate-benefits-layout,.affiliate-faq-layout{gap:40px}}
+@media(max-width:760px){.affiliate-page-hero{min-height:580px;padding:68px 22px 48px;background-position:57% center}.affiliate-page-hero-inner{max-width:100%}.affiliate-page-hero h1{font-size:clamp(39px,10vw,55px);letter-spacing:-2.5px}.affiliate-page-hero-inner>p{font-size:11px;max-width:100%}.affiliate-hero-actions{gap:11px;flex-wrap:wrap}.affiliate-hero-note{margin-top:24px}.affiliate-page-hero-art{top:auto;bottom:-75px;right:-20px;transform:scale(.62);opacity:.38}.affiliate-introduction,.affiliate-how-section,.affiliate-benefits-section,.affiliate-brands-section,.affiliate-faq-section,.affiliate-final-cta{padding:61px 22px}.affiliate-intro-layout,.affiliate-benefits-layout,.affiliate-faq-layout{grid-template-columns:1fr;gap:25px}.affiliate-intro-layout h2,.affiliate-benefits-copy h2,.affiliate-brands-heading h2,.affiliate-faq-layout h2{font-size:36px}.affiliate-step-grid{grid-template-columns:1fr 1fr;gap:8px;margin-top:25px}.affiliate-step-card{min-height:180px;padding:15px 13px}.affiliate-step-card h3{font-size:13px}.affiliate-step-card p{font-size:8px}.affiliate-benefits-list{grid-template-columns:1fr;gap:7px}.affiliate-benefit-row{min-height:45px}.affiliate-brands-heading{display:block;margin-bottom:22px}.affiliate-brands-heading>p{margin-top:12px}.affiliate-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:21px}.affiliate-brand-card{min-height:100px;padding:14px 12px 10px}.affiliate-brand-lockup{gap:7px;min-height:38px;padding-right:21px}.affiliate-brand-logo-wrap{width:30px;height:30px}.affiliate-brand-logo-img{width:27px;height:27px}.affiliate-brand-mark-fallback{font-size:21px}.affiliate-brand-lockup>b{font-size:12px}.affiliate-brand-category{margin-top:8px;padding-top:7px;font-size:7px}.affiliate-final-cta h2{font-size:39px}.affiliate-final-cta .button{max-width:100%;font-size:10px}}
+@media(max-width:390px){.affiliate-step-grid{grid-template-columns:1fr}.affiliate-step-card{min-height:0}.affiliate-brand-grid{grid-template-columns:1fr 1fr;gap:7px}.affiliate-brand-card{padding:13px 10px 9px}.affiliate-brand-lockup{gap:5px}.affiliate-brand-logo-wrap{width:25px;height:25px}.affiliate-brand-logo-img{width:23px;height:23px}.affiliate-brand-mark-fallback{font-size:19px}.affiliate-brand-lockup>b{font-size:11px}}
+@media(max-width:760px){.affiliate-brand-logo-fallback-svg{width:24px;height:24px}.affiliate-brand-logo-fallback-svg.amazon-logo{width:25px;height:21px}.affiliate-brand-logo-fallback-svg.adobe-logo{width:23px;height:23px}.affiliate-brand-logo-wrap{overflow:hidden}}

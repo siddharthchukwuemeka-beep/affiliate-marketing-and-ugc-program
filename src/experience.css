@@ -1,0 +1,57 @@
+/* Logged-out full-site video treatment: brighter footage, translucent sections, premium contrast. */
+#root .film-overlay-global .film-controls,#root .film-overlay-global .film-credit{display:none!important}
+#root .site-frame.has-video-backdrop main>div{opacity:1!important}
+#root .site-frame.has-video-backdrop .hero-film-global .hero-film-video{filter:brightness(1.18) saturate(1.16) contrast(1.02)}
+#root .site-frame.has-video-backdrop .hero-film-global .hero-film-shade{background:linear-gradient(90deg,rgba(10,9,13,.59) 0%,rgba(12,11,15,.43) 34%,rgba(12,11,15,.19) 68%,rgba(12,11,15,.12) 100%),linear-gradient(0deg,rgba(10,9,13,.25),transparent 25%,rgba(10,9,13,.04) 80%)}
+html body #root .site-frame.has-video-backdrop main section:not(.hero):not(.manifesto){background-color:rgba(15,14,18,.43)!important;color:#f8f6fb;backdrop-filter:blur(1px)}
+html body #root .site-frame.has-video-backdrop main section.page-hero:not(.hero):not(.manifesto){background-color:rgba(16,15,19,.38)!important;background-image:none!important}
+html body #root .site-frame.has-video-backdrop main .brand-rail{background-color:rgba(15,14,18,.5)!important;color:#fff}
+.site-frame.has-video-backdrop main .brand-rail .rail-label,.site-frame.has-video-backdrop main .brand-rail>p{color:#d2ced8}
+.site-frame.has-video-backdrop main .rail-brand{color:#efedf3;filter:none;opacity:.92}
+.site-frame.has-video-backdrop main .section-heading h2,.site-frame.has-video-backdrop main .creator-intro h2,.site-frame.has-video-backdrop main .about-story h2,.site-frame.has-video-backdrop main .contact-aside h2,.site-frame.has-video-backdrop main .faq-side h2,.site-frame.has-video-backdrop main .creator-feature-copy h2{color:#fff}
+.site-frame.has-video-backdrop main .section-heading>p,.site-frame.has-video-backdrop main .creator-intro-grid>div:last-child p,.site-frame.has-video-backdrop main .about-story-grid>div:last-child p,.site-frame.has-video-backdrop main .contact-aside>p,.site-frame.has-video-backdrop main .creator-feature-copy>p{color:#d4d0da}
+.site-frame.has-video-backdrop main .steps-section .step-row{border-color:#ffffff30}
+.site-frame.has-video-backdrop main .steps-section .step-row h3,.site-frame.has-video-backdrop main .feature-item h3,.site-frame.has-video-backdrop main .flow-steps h3{color:#fff}
+.site-frame.has-video-backdrop main .steps-section .step-row p,.site-frame.has-video-backdrop main .feature-item p,.site-frame.has-video-backdrop main .flow-steps p{color:#d0ccd5}
+.site-frame.has-video-backdrop main .feature-row,.site-frame.has-video-backdrop main .flow-steps>div,.site-frame.has-video-backdrop main .values-grid article,.site-frame.has-video-backdrop main .contact-topic{border-color:#ffffff35}
+.site-frame.has-video-backdrop main .feature-item>span,.site-frame.has-video-backdrop main .values-grid article>span{color:#c1b4ff}
+.site-frame.has-video-backdrop main .manifesto{background:rgba(19,18,23,.68)!important}
+.site-frame.has-video-backdrop main .creator-types .type-tile{background:rgba(255,255,255,.96);color:#24222a}
+.site-frame.has-video-backdrop main .creator-types .type-tile>span,.site-frame.has-video-backdrop main .creator-types .type-tile p{color:#77747d}
+.site-frame.has-video-backdrop main .brand-card,.site-frame.has-video-backdrop main .opportunity-card,.site-frame.has-video-backdrop main .path-card,.site-frame.has-video-backdrop main .contact-form,.site-frame.has-video-backdrop main .faq-side,.site-frame.has-video-backdrop main .dashboard-banner,.site-frame.has-video-backdrop main .dash-list-panel,.site-frame.has-video-backdrop main .profile-panel,.site-frame.has-video-backdrop main .activity-note{background:rgba(255,255,255,.97);color:#24222a}
+.site-frame.has-video-backdrop main .callout{background:rgba(18,17,22,.75)}
+.site-frame.has-video-backdrop main .join-page{background:rgba(255,255,255,.92)!important}
+.site-frame.has-video-backdrop main .join-aside{background:rgba(19,18,23,.82)!important}
+.site-frame.has-video-backdrop main .dashboard-page{background:rgba(247,246,243,.94)!important}
+.site-frame.has-video-backdrop .site-header{background:rgba(249,248,246,.94)}
+.site-frame.has-video-backdrop .footer{background:rgba(15,14,18,.72)!important}
+.home-income-guide{padding:94px 40px;background:rgba(15,14,18,.55);color:#fff}
+.income-guide-heading{max-width:720px}
+.income-guide-heading h2{font:500 clamp(40px,5vw,60px)/1.07 'Manrope';letter-spacing:-2.7px;margin:17px 0 15px}
+.income-guide-heading h2 em{font-family:Georgia,serif;font-weight:400;color:#b9a8ff}
+.income-guide-heading>p{max-width:690px;color:#d4cfdb;font-size:12px;line-height:1.9}
+.income-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:35px}
+.income-path-card{position:relative;padding:23px 24px 21px;background:rgba(27,25,32,.74);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);box-shadow:0 12px 40px #0002}
+.income-path-index{color:#b4a7e8;font-size:8px;letter-spacing:1.2px}
+.income-icon{position:absolute;right:22px;top:18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(166,145,255,.15);color:#c3b4ff}
+.income-path-card h3{font:600 19px 'Manrope';letter-spacing:-.6px;margin:21px 0 8px}
+.income-path-card>p{max-width:450px;color:#d0cbd5;font-size:10px;line-height:1.85;min-height:55px}
+.income-path-meta{display:flex;gap:7px;margin:17px 0}
+.income-path-meta span{padding:6px 8px;border:1px solid #ffffff27;color:#c5bfce;font-size:7px;letter-spacing:.8px}
+.income-path-card>a{display:flex;align-items:center;gap:8px;color:#c4b5ff;font-size:9px;font-weight:600}
+.income-disclaimer{display:flex;align-items:flex-start;gap:8px;color:#c6c1cc;font-size:8px;line-height:1.7;margin:17px 0 0}
+.income-disclaimer svg{flex:none;color:#b8a8ff}
+.film-board{width:min(490px,40vw);padding:17px 20px 14px;background:rgba(17,16,22,.86);border-color:rgba(255,255,255,.4);box-shadow:0 24px 80px #08070baa}
+.film-board-detail h3{font:600 19px/1.2 'Manrope';letter-spacing:-.4px;margin:17px 0 7px;color:#fff}
+.film-board-detail>p:not(.film-board-note){font-size:9px;line-height:1.7;color:#e3dee8;margin:0;max-width:400px}
+.film-board-detail .film-board-flow{justify-content:flex-start;gap:12px;margin:15px 0 12px}
+.film-board-detail .film-board-flow>div{flex:1;min-width:0;gap:5px}
+.film-board-detail .film-board-flow>div b{font-size:18px}
+.film-board-detail .film-board-flow>div span{font-size:7px;line-height:1.4;white-space:normal;color:#f5f2f7}
+.film-board-detail .film-board-flow>svg{width:12px}
+.film-board-note{border-top:1px solid #ffffff35!important;padding-top:10px!important;color:#c5bdce!important;font-size:7px!important;line-height:1.6!important;margin:0!important}
+.film-controls{min-width:420px;justify-content:space-between;background:rgba(15,14,18,.84);border-color:#ffffff55;box-shadow:0 12px 30px #0005}
+.film-controls .film-scene-label{min-width:220px;color:#fff}
+.film-progress button[aria-current="step"] i{background:#d2c5ff;box-shadow:0 0 10px #a894ff}
+@media(max-width:760px){.film-board{padding:13px 15px 11px}.film-board-detail h3{font-size:16px;margin:10px 0 5px}.film-board-detail>p:not(.film-board-note){font-size:8px}.film-board-detail .film-board-flow{gap:7px;margin:10px 0}.film-board-detail .film-board-flow>div b{font-size:15px}.film-board-detail .film-board-flow>div span{font-size:6px}.film-board-note{padding-top:7px!important;font-size:6px!important}.film-controls{min-width:0;width:max-content;max-width:calc(100vw - 44px);justify-content:flex-start}.film-controls .film-scene-label{min-width:100px;max-width:150px}}
+@media(max-width:760px){.home-income-guide{padding:67px 22px}.income-guide-heading h2{font-size:41px}.income-paths{grid-template-columns:1fr;gap:10px;margin-top:25px}.income-path-card{padding:19px}.income-path-card h3{font-size:17px}.income-path-card>p{min-height:0}.site-frame.has-video-backdrop main section:not(.hero):not(.manifesto){background-color:rgba(15,14,18,.54)!important}.site-frame.has-video-backdrop main .creator-types .type-tile{background:rgba(255,255,255,.97)}}

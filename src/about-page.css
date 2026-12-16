@@ -1,0 +1,30 @@
+/* About Northstar page */
+.about-programs{padding:76px 40px;background:rgba(13,12,16,.48);color:#fff}
+.about-programs>.section-shell{max-width:1160px}
+.about-program-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:27px}
+.about-program-grid article{padding:24px;background:linear-gradient(145deg,rgba(26,24,31,.88),rgba(15,14,18,.78));border:1px solid rgba(255,255,255,.2)}
+.about-program-grid article>span{color:#b9a8ff;font-size:8px;letter-spacing:1.2px}
+.about-program-grid h3{margin:21px 0 9px;color:#fff;font:600 23px/1.2 'Manrope';letter-spacing:-.7px}
+.about-program-grid h3 em{font-family:Georgia,serif;font-weight:400;color:#b9a8ff}
+.about-program-grid p{min-height:54px;color:#d4d0da;font-size:10px;line-height:1.8}
+.about-program-grid .text-link{color:#d1c5ff}
+.about-vision{padding:76px 40px;background:rgba(20,18,24,.75);color:#fff}
+.about-vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.about-vision-grid article+article{border-left:1px solid rgba(255,255,255,.18);padding-left:45px}
+.about-vision-grid h2{margin:16px 0 10px;color:#fff;font:500 clamp(31px,3.8vw,45px)/1.14 'Manrope';letter-spacing:-1.9px}
+.about-vision-grid h2 em{font-family:Georgia,serif;font-weight:400;color:#b9a8ff}
+.about-vision-grid p{max-width:440px;color:#d6d1dc;font-size:11px;line-height:1.85}
+.about-values-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:32px}
+.about-values-grid article{min-height:150px;padding:17px 14px;background:rgba(25,23,30,.8);border:1px solid rgba(255,255,255,.18)}
+.about-values-grid article>span{color:#b9a8ff;font:500 9px 'Manrope';letter-spacing:1px}
+.about-values-grid h3{margin:19px 0 7px;color:#fff;font:600 14px 'Manrope'}
+.about-values-grid p{margin:0;color:#d1ccd7;font-size:8px;line-height:1.7}
+.about-welcome{padding:76px 40px 86px;background:rgba(13,12,16,.58);color:#fff;text-align:center}
+.about-welcome>.section-shell{max-width:740px}
+.about-welcome .eyebrow{justify-content:center}
+.about-welcome h2{margin:17px 0 10px;color:#fff;font:500 clamp(40px,5vw,57px)/1.08 'Manrope';letter-spacing:-2.7px}
+.about-welcome h2 em{font-family:Georgia,serif;font-weight:400;color:#b9a8ff}
+.about-welcome p{margin:0 auto 22px;color:#d7d2dc;font-size:12px}
+@media(max-width:900px){.about-values-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.about-vision-grid{gap:30px}.about-vision-grid article+article{padding-left:30px}}
+@media(max-width:760px){.about-programs,.about-vision,.about-welcome{padding:60px 22px}.about-program-grid,.about-vision-grid{grid-template-columns:1fr;gap:10px}.about-program-grid article{padding:19px}.about-program-grid h3{font-size:21px;margin-top:15px}.about-program-grid p{min-height:0}.about-vision-grid article+article{border-left:0;border-top:1px solid rgba(255,255,255,.18);padding:23px 0 0}.about-vision-grid h2{font-size:34px}.about-values-grid{grid-template-columns:1fr 1fr;gap:8px;margin-top:23px}.about-values-grid article{min-height:125px;padding:14px 12px}.about-values-grid h3{margin:14px 0 6px;font-size:13px}.about-values-grid p{font-size:8px}.about-welcome h2{font-size:40px}}
+@media(max-width:390px){.about-values-grid{grid-template-columns:1fr}.about-values-grid article{min-height:0}}

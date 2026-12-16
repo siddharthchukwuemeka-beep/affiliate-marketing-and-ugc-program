@@ -1,0 +1,15 @@
+/* Northstar homepage editorial content sections */
+.home-remote-section{position:relative;padding:92px 40px;background:rgba(13,12,16,.48);color:#fff;overflow:hidden}
+.home-remote-inner{max-width:1160px}
+.home-remote-inner h2,.home-brand-intro h2{font:500 clamp(38px,4.7vw,56px)/1.08 'Manrope',sans-serif;letter-spacing:-2.7px;margin:17px 0 15px;color:#fff}
+.home-remote-inner h2 em,.home-brand-intro h2 em{font-family:Georgia,serif;font-weight:400;color:#b9a8ff}
+.home-remote-inner>p,.home-brand-intro>div>p{max-width:700px;color:#e0dce5;font-size:12px;line-height:1.9}
+.home-remote-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.home-remote-tags span{padding:9px 11px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.19);color:#e9e6ef;font-size:8px;letter-spacing:.8px}
+.home-brand-intro{padding:75px 40px 30px;background:rgba(13,12,16,.47);color:#fff}
+.home-brand-intro .section-shell{max-width:1160px}
+.home-brand-intro h2{font-size:clamp(34px,4vw,47px);margin-top:15px}
+.home-brand-intro>div>p{font-size:11px;max-width:650px}
+.home-brand-examples{color:#c7b9ff!important;font-size:10px!important;letter-spacing:.25px}
+.home-brand-intro .text-link{color:#d2c5ff;margin-top:8px}
+@media(max-width:760px){.home-remote-section{padding:65px 22px}.home-remote-inner h2{font-size:39px;letter-spacing:-2px}.home-remote-inner>p{font-size:11px}.home-remote-tags{gap:6px}.home-remote-tags span{font-size:7px;padding:8px}.home-brand-intro{padding:58px 22px 22px}.home-brand-intro h2{font-size:34px;letter-spacing:-1.7px}.home-brand-intro>div>p{font-size:10px}}

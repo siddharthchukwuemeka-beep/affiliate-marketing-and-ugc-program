@@ -1,0 +1,26 @@
+/* Calm, editorial brand directory: wordmarks first, taxonomy second. */
+.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.brand-directory-card{min-height:184px;padding:20px 21px 16px;position:relative;overflow:hidden;isolation:isolate;border:1px solid rgba(255,255,255,.2);border-radius:8px;background:linear-gradient(145deg,rgba(30,28,35,.76),rgba(17,16,20,.61));color:#fff;box-shadow:0 12px 35px rgba(0,0,0,.13);backdrop-filter:blur(8px);transition:transform .28s ease,border-color .28s ease,background .28s ease}
+.brand-directory-card:before{content:'';position:absolute;z-index:-1;right:-50px;top:-75px;width:175px;height:175px;border-radius:50%;background:var(--brand-color);opacity:.11;filter:blur(35px);transition:opacity .28s ease,transform .28s ease}
+.brand-directory-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.43);background:linear-gradient(145deg,rgba(38,35,45,.8),rgba(19,18,23,.68))}
+.brand-directory-card:hover:before{opacity:.2;transform:scale(1.2)}
+.directory-card-top{display:flex;align-items:center;justify-content:space-between;min-height:22px}
+.directory-card-index{font:500 8px 'DM Sans',sans-serif;letter-spacing:1.6px;color:rgba(255,255,255,.49)}
+.brand-directory-card .brand-category{padding:6px 9px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:rgba(255,255,255,.73);font-size:8px;letter-spacing:.35px}
+.directory-brand-lockup{display:flex;align-items:center;gap:12px;margin:17px 0 7px;min-height:43px}
+.brand-directory-card .brand-mark{display:inline-grid;width:auto;height:auto;min-width:0;padding:0;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--brand-color);font:800 35px/.95 'Manrope',sans-serif;letter-spacing:-2px;filter:none}
+.brand-directory-card:nth-child(4n) .brand-mark{font-size:30px}
+.brand-directory-card h3{margin:0;color:#fff;font:700 21px/1.05 'Manrope',sans-serif;letter-spacing:-.7px}
+.brand-directory-card>p{min-height:28px;margin:0;color:rgba(245,242,249,.7);font-size:9px;line-height:1.55}
+.directory-card-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.14);color:rgba(245,242,249,.55);font-size:8px;letter-spacing:.35px}
+.directory-card-bottom svg{color:#b4a1ff;transition:transform .2s ease}
+.brand-directory-card:hover .directory-card-bottom svg{transform:translate(2px,-2px)}
+.directory-section{position:relative}
+.site-frame.has-video-backdrop main .directory-section{background-color:rgba(13,12,16,.22)!important;backdrop-filter:none}
+.site-frame.has-video-backdrop main .directory-section .section-heading h2{color:#fff}
+.site-frame.has-video-backdrop main .directory-section .section-heading>p{color:rgba(255,255,255,.75)}
+.site-frame.has-video-backdrop main .directory-section .brand-directory-card{background:linear-gradient(145deg,rgba(30,28,35,.75),rgba(17,16,20,.59))}
+.site-frame.has-video-backdrop main .directory-section .brand-directory-card:hover{background:linear-gradient(145deg,rgba(38,35,45,.8),rgba(19,18,23,.68))}
+.site-frame.has-video-backdrop main .directory-section .text-link{color:#d0c3ff}
+@media(max-width:900px){.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-directory-card{min-height:176px}}
+@media(max-width:600px){.brand-grid{grid-template-columns:1fr;gap:10px}.brand-directory-card{min-height:157px;padding:17px 18px 14px}.directory-brand-lockup{margin:12px 0 6px}.brand-directory-card .brand-mark{font-size:31px}.brand-directory-card h3{font-size:19px}.brand-directory-card>p{min-height:0}.directory-card-bottom{margin-top:10px;padding-top:8px}}
