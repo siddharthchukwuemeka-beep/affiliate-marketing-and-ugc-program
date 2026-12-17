@@ -1,0 +1,22 @@
+import { Router } from 'express';
+import { requireAuth, requireAdmin } from '../middleware/auth.js';
+import User from '../models/User.js';
+import Campaign from '../models/Campaign.js';
+import Commission from '../models/Commission.js';
+import Transaction from '../models/Transaction.js';
+import { Withdrawal, Ticket } from '../models/Financial.js';
+import AuditLog from '../models/AuditLog.js';
+import { CreatorApplication, Submission } from '../models/Creator.js';
+
+const router=Router();router.use(requireAuth,requireAdmin);
+router.get('/overview',async(req,res,next)=>{try{const [users,campaigns,commissions,withdrawals,tickets]=await Promise.all([User.countDocuments(),Campaign.countDocuments(),Commission.countDocuments(),Withdrawal.countDocuments({status:'PENDING'}),Ticket.countDocuments({status:{$in:['OPEN','IN_PROGRESS']}})]);res.json({users,campaigns,commissions,pendingWithdrawals:withdrawals,openTickets:tickets})}catch(e){next(e)}});
+router.get('/users',async(req,res,next)=>{try{const q=req.query.q?{ $or:[{name:new RegExp(req.query.q,'i')},{email:new RegExp(req.query.q,'i')},{referralCode:new RegExp(req.query.q,'i')}]}:{};res.json({users:await User.find(q).select('-passwordHash').sort({createdAt:-1}).limit(200)})}catch(e){next(e)}});
+router.patch('/users/:id/status',async(req,res,next)=>{try{if(!['ACTIVE','SUSPENDED','PENDING_VERIFICATION'].includes(req.body.status))return res.status(400).json({error:'Invalid status'});const user=await User.findByIdAndUpdate(req.params.id,{status:req.body.status},{new:true,runValidators:true});if(!user)return res.status(404).json({error:'User not found'});await AuditLog.create({actor:req.user._id,action:'UPDATE_USER_STATUS',entityType:'User',entityId:user._id,metadata:{status:user.status},ipAddress:req.ip});res.json({user})}catch(e){next(e)}});
+router.get('/financial/transactions',async(req,res,next)=>{try{res.json({transactions:await Transaction.find().populate('user','name email').sort({createdAt:-1}).limit(500)})}catch(e){next(e)}});
+router.get('/withdrawals',async(req,res,next)=>{try{res.json({withdrawals:await Withdrawal.find().populate('user','name email').sort({createdAt:-1})})}catch(e){next(e)}});
+router.get('/creator/applications',async(req,res,next)=>{try{res.json({applications:await CreatorApplication.find().populate('user','name email').populate('campaign','title brandName status').sort({createdAt:-1})})}catch(e){next(e)}});
+router.patch('/creator/applications/:id',async(req,res,next)=>{try{if(!['PENDING','APPROVED','REJECTED','ASSIGNED','CANCELLED'].includes(req.body.status))return res.status(400).json({error:'Invalid status'});const application=await CreatorApplication.findByIdAndUpdate(req.params.id,{status:req.body.status},{new:true,runValidators:true});if(!application)return res.status(404).json({error:'Application not found'});res.json({application})}catch(e){next(e)}});
+router.get('/creator/submissions',async(req,res,next)=>{try{res.json({submissions:await Submission.find().populate('user','name email').populate('campaign','title brandName').sort({createdAt:-1})})}catch(e){next(e)}});
+router.patch('/creator/submissions/:id/review',async(req,res,next)=>{try{const {status,revisionNote}=req.body;if(!['APPROVED','REJECTED','REVISION_REQUESTED'].includes(status))return res.status(400).json({error:'Invalid status'});const submission=await Submission.findByIdAndUpdate(req.params.id,{status,revisionNote:revisionNote||''},{new:true,runValidators:true});if(!submission)return res.status(404).json({error:'Submission not found'});res.json({submission})}catch(e){next(e)}});
+router.get('/audit',async(req,res,next)=>{try{res.json({logs:await AuditLog.find().populate('actor','name email').sort({createdAt:-1}).limit(300)})}catch(e){next(e)}});
+export default router;
