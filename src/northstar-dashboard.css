@@ -15,10 +15,10 @@
   .nx-main{width:100%!important;max-width:100vw!important;padding:14px 12px 96px!important;overflow-x:hidden!important}
   .nx-welcome{width:100%!important;min-height:150px!important;padding:16px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important}
   .nx-welcome h2{font-size:24px!important}.nx-welcome-actions{width:100%!important;display:flex!important;flex-direction:row!important}.nx-welcome-actions .nx-button{flex:1!important}
-  .nx-financial-strip{display:flex!important;flex-direction:column!important;width:100%!important;max-width:100%!important;margin:12px 0!important}
-  .nx-financial-primary{width:100%!important;min-width:0!important;padding:16px!important}.nx-financial-primary>strong{font-size:30px!important}
+  .nx-financial-strip{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important}
+  .nx-financial-primary{width:100%!important;height:auto!important;min-width:0!important}
   .nx-financial-ledger{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
-  .nx-financial-ledger article{width:100%!important;min-height:74px!important;padding:14px 16px!important;border-right:0!important;border-bottom:1px solid #efeff4!important}
+  .nx-financial-ledger article{width:100%!important;height:auto!important;min-height:72px!important;border-right:0!important;border-bottom:1px solid #efeff4!important}
   .nx-financial-ledger article:last-child{border-bottom:0!important}.nx-financial-ledger b{margin:8px 0 3px!important;font-size:20px!important}
   .nx-overview-grid,.nx-bottom-grid,.nx-wallet-grid,.nx-profile-layout,.nx-support-layout,.nx-finance-detail-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
   .nx-chart-panel,.nx-activity-panel,.nx-referral-card,.nx-panel{width:100%!important;min-width:0!important}
