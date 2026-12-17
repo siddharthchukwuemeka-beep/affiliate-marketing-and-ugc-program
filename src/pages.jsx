@@ -69,7 +69,7 @@ export function HeroFilm({ global = false, showBoard = true }) {
   return <>
     <div className={global ? 'hero-film hero-film-global' : 'hero-film'} aria-label="Rotating creator and affiliate marketing film">
     <div className="hero-film-poster" style={{ backgroundImage: `url("${film.poster}")` }}/>
-    <video ref={videoRef} className={ready ? 'hero-film-video is-ready' : 'hero-film-video'} key={film.src} src={film.src} poster={film.poster} autoPlay={playing && !reducedMotion} muted playsInline loop preload="metadata" onCanPlay={handleCanPlay} aria-label={film.alt}/>
+    <video ref={videoRef} className={ready ? 'hero-film-video is-ready' : 'hero-film-video'} key={film.src} src={film.src} poster={film.poster} autoPlay={playing && !reducedMotion} muted={true} playsInline={true} disablePictureInPicture loop preload="auto" onCanPlay={handleCanPlay} onLoadedData={handleCanPlay} aria-label={film.alt}/>
     <div className="hero-film-shade"/><div className="film-grain"/>
     </div>
     {global ? createPortal(<div className={`film-overlay-ui film-overlay-global ${showBoard && atTop ? 'film-overlay-home' : ''}`}>{overlays}</div>, document.body) : <div className="film-overlay-ui">{overlays}</div>}
