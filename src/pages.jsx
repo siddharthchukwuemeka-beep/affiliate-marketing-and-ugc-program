@@ -25,16 +25,8 @@ export function HeroFilm({ global = false, showBoard = true }) {
   const [playing, setPlaying] = useState(true);
   const [ready, setReady] = useState(false);
   const [atTop, setAtTop] = useState(() => typeof window !== 'undefined' && window.scrollY < 120);
-  const [reducedMotion, setReducedMotion] = useState(() => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   const videoRef = useRef(null);
   const film = heroFilms[active];
-
-  useEffect(() => {
-    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const updatePreference = () => setReducedMotion(preference.matches);
-    preference.addEventListener?.('change', updatePreference);
-    return () => preference.removeEventListener?.('change', updatePreference);
-  }, []);
 
   useEffect(() => {
     const updateScroll = () => setAtTop(window.scrollY < 120);
@@ -43,23 +35,21 @@ export function HeroFilm({ global = false, showBoard = true }) {
   }, []);
 
   useEffect(() => {
-    if (!playing || reducedMotion) return undefined;
+    if (!playing) return undefined;
     const timer = window.setTimeout(() => {
       setReady(false);
       setActive(current => (current + 1) % heroFilms.length);
     }, 5000);
     return () => window.clearTimeout(timer);
-  }, [active, playing, reducedMotion]);
-
-  useEffect(() => {
-    if (!videoRef.current) return;
-    if (playing && !reducedMotion) videoRef.current.play().catch(error => { if (error?.name !== 'AbortError') setPlaying(false); });
-    else videoRef.current.pause();
-  }, [active, playing, reducedMotion]);
+  }, [active, playing]);
 
   const handleCanPlay = () => {
     setReady(true);
-    if (playing && !reducedMotion) videoRef.current?.play().catch(error => { if (error?.name !== 'AbortError') setPlaying(false); });
+    if (videoRef.current) {
+      videoRef.current.muted = true;
+      videoRef.current.playsInline = true;
+      if (playing) videoRef.current.play().catch(() => {});
+    }
   };
 
   const overlays = <></>;
@@ -67,7 +57,7 @@ export function HeroFilm({ global = false, showBoard = true }) {
   return <>
     <div className={global ? 'hero-film hero-film-global' : 'hero-film'} aria-label="Rotating creator and affiliate marketing film">
     <div className="hero-film-poster" style={{ backgroundImage: `url("${film.poster}")` }}/>
-    <video ref={videoRef} className={ready ? 'hero-film-video is-ready' : 'hero-film-video'} key={film.src} src={film.src} poster={film.poster} autoPlay={playing && !reducedMotion} muted={true} playsInline={true} disablePictureInPicture loop preload="auto" onCanPlay={handleCanPlay} onLoadedData={handleCanPlay} aria-label={film.alt}/>
+    <video ref={videoRef} className={ready ? 'hero-film-video is-ready' : 'hero-film-video'} key={film.src} src={film.src} poster={film.poster} autoPlay={playing} muted={true} playsInline={true} disablePictureInPicture loop preload="auto" onCanPlay={handleCanPlay} onLoadedData={handleCanPlay} aria-label={film.alt}/>
     <div className="hero-film-shade"/><div className="film-grain"/>
     </div>
     {global ? createPortal(<div className={`film-overlay-ui film-overlay-global ${showBoard && atTop ? 'film-overlay-home' : ''}`}>{overlays}</div>, document.body) : <div className="film-overlay-ui">{overlays}</div>}
