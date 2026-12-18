@@ -64,7 +64,8 @@ app.use('/api/admin', adminRoutes);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDirectory = path.resolve(__dirname,'..','dist');
 if(process.env.NODE_ENV==='production'||fs.existsSync(distDirectory)){
-  app.use(express.static(distDirectory,{index:false,maxAge:'1h'}));
+  app.use('/assets', express.static(path.join(distDirectory,'assets'), { immutable: true, maxAge: '1y' }));
+  app.use(express.static(distDirectory,{index:false,maxAge:0,setHeaders:(res,filePath)=>{if(filePath.endsWith('index.html'))res.setHeader('Cache-Control','no-cache, no-store, must-revalidate')}}));
   app.get(/^\/((?!api\/).)*$/,(_req,res)=>{
     const indexFile=path.join(distDirectory,'index.html');
     if(fs.existsSync(indexFile))return res.sendFile(indexFile);
